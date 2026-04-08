@@ -1,0 +1,6 @@
+[submodule "submodules/automation/scada/pyscada"]
+	path = submodules/automation/scada/pyscada
+	url = https://github.com/pyscada/pyscada.git
+[submodule "submodules/automation/scada/sharp-scada"]
+	path = submodules/automation/scada/sharp-scada
+	url = https://github.com/GavinYellow/SharpSCADA.git
