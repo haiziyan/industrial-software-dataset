@@ -10,3 +10,33 @@
 [submodule "submodules/automation/protocols/python-snap7"]
 	path = submodules/automation/protocols/python-snap7
 	url = https://github.com/gijzelaerr/python-snap7.git
+[submodule "submodules/automation/edge/neuron"]
+	path = submodules/automation/edge/neuron
+	url = https://github.com/emqx/neuron.git
+[submodule "submodules/automation/edge/thingsboard-gateway"]
+	path = submodules/automation/edge/thingsboard-gateway
+	url = https://github.com/thingsboard/thingsboard-gateway.git
+[submodule "submodules/design-manufacturing/cad/rapcad"]
+	path = submodules/design-manufacturing/cad/rapcad
+	url = https://github.com/GilesBathgate/RapCAD.git
+[submodule "submodules/design-manufacturing/cad/jsketcher"]
+	path = submodules/design-manufacturing/cad/jsketcher
+	url = https://github.com/xibyte/jsketcher.git
+[submodule "submodules/design-manufacturing/renderer/mayo"]
+	path = submodules/design-manufacturing/renderer/mayo
+	url = https://github.com/fougue/mayo.git
+[submodule "submodules/design-manufacturing/constraint-solver/solvespace"]
+	path = submodules/design-manufacturing/constraint-solver/solvespace
+	url = https://github.com/solvespace/solvespace.git
+[submodule "submodules/design-manufacturing/constraint-solver/eric-constraint-solver"]
+	path = submodules/design-manufacturing/constraint-solver/eric-constraint-solver
+	url = https://github.com/ericPrince/constraint-solver.git
+[submodule "submodules/design-manufacturing/ui-framework/saribbon"]
+	path = submodules/design-manufacturing/ui-framework/saribbon
+	url = https://github.com/czyt1988/SARibbon.git
+[submodule "submodules/design-manufacturing/ui-framework/qtribbon"]
+	path = submodules/design-manufacturing/ui-framework/qtribbon
+	url = https://github.com/liang1057/QtRibbonGUI.git
+[submodule "submodules/design-manufacturing/spatial-index/libspatialindex"]
+	path = submodules/design-manufacturing/spatial-index/libspatialindex
+	url = https://github.com/libspatialindex/libspatialindex.git
