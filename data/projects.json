@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-04-08",
+    "totalProjects": 56
+  },
+  "sectors": [
+    {
+      "id": "industrial-automation",
+      "name": "工业自动化",
+      "name_en": "Industrial Automation",
+      "description": "工厂生产过程的监控、控制和信息化系统"
+    },
+    {
+      "id": "design-manufacturing",
+      "name": "工业设计与制造",
+      "name_en": "Industrial Design & Manufacturing",
+      "description": "产品设计、工程仿真和制造工艺相关软件"
+    }
+  ],
+  "categories": [
+    {"id": "scada", "name": "SCADA系统", "name_en": "SCADA Systems", "sector": "industrial-automation", "icon": "📊"},
+    {"id": "mes", "name": "MES系统", "name_en": "MES Systems", "sector": "industrial-automation", "icon": "🏭"},
+    {"id": "plc", "name": "PLC相关", "name_en": "PLC Related", "sector": "industrial-automation", "icon": "🔧"},
+    {"id": "protocols", "name": "工业通信协议", "name_en": "Industrial Protocols", "sector": "industrial-automation", "icon": "📡"},
+    {"id": "iiot-platforms", "name": "IIoT平台", "name_en": "IIoT Platforms", "sector": "industrial-automation", "icon": "☁️"},
+    {"id": "edge", "name": "边缘计算", "name_en": "Edge Computing", "sector": "industrial-automation", "icon": "🌐"},
+    {"id": "cad", "name": "CAD图形平台", "name_en": "CAD Platforms", "sector": "design-manufacturing", "icon": "📐"},
+    {"id": "cae", "name": "CAE仿真", "name_en": "CAE Simulation", "sector": "design-manufacturing", "icon": "🔬"},
+    {"id": "eda", "name": "EDA电子设计", "name_en": "EDA Tools", "sector": "design-manufacturing", "icon": "🔌"},
+    {"id": "geometry-kernel", "name": "几何造型器", "name_en": "Geometry Kernels", "sector": "design-manufacturing", "icon": "💎"},
+    {"id": "renderer", "name": "显示渲染器", "name_en": "Renderers", "sector": "design-manufacturing", "icon": "🎨"},
+    {"id": "constraint-solver", "name": "几何约束求解器", "name_en": "Constraint Solvers", "sector": "design-manufacturing", "icon": "🧩"},
+    {"id": "ui-framework", "name": "UI界面框架", "name_en": "UI Frameworks", "sector": "design-manufacturing", "icon": "🖼️"},
+    {"id": "spatial-index", "name": "空间数据索引", "name_en": "Spatial Index", "sector": "design-manufacturing", "icon": "📍"},
+    {"id": "data-format", "name": "数据格式", "name_en": "Data Formats", "sector": "design-manufacturing", "icon": "📄"},
+    {"id": "computational-geometry", "name": "计算几何", "name_en": "Computational Geometry", "sector": "design-manufacturing", "icon": "📏"}
+  ],
+  "projects": [
+    {"id": "rapid-scada", "name": "Rapid SCADA", "category": "scada", "url": "https://github.com/RapidScada/scada-v6", "language": "C#", "license": "Apache-2.0", "description": "开源工业自动化平台，支持分布式部署"},
+    {"id": "scada-lts", "name": "SCADA-LTS", "category": "scada", "url": "https://github.com/SCADA-LTS/scada-lts", "language": "Java", "license": "GPL-2.0", "description": "Web-based多平台SCADA解决方案"},
+    {"id": "pyscada", "name": "PyScada", "category": "scada", "url": "https://github.com/pyscada/pyscada", "language": "Python", "license": "AGPL-3.0", "description": "Django后端的SCADA系统"},
+    {"id": "sharp-scada", "name": "SharpSCADA", "category": "scada", "url": "https://github.com/GavinYellow/SharpSCADA", "language": "C#", "license": "MIT", "description": "C# WPF工业上位机解决方案"},
+    
+    {"id": "qcadoo-mes", "name": "qcadoo MES", "category": "mes", "url": "https://github.com/qcadoo/mes", "language": "Java", "license": "AGPL-3.0", "description": "中小企业生产管理系统"},
+    
+    {"id": "openplc", "name": "OpenPLC", "category": "plc", "url": "https://github.com/thiagoralves/OpenPLC_v3", "language": "C/C++", "license": "MIT", "description": "软件PLC运行时"},
+    {"id": "eclipse-4diac", "name": "Eclipse 4diac", "category": "plc", "url": "https://github.com/eclipse-4diac/4diac-ide", "language": "Java", "license": "EPL-2.0", "description": "IEC 61499分布式自动化IDE"},
+    {"id": "beremiz", "name": "Beremiz", "category": "plc", "url": "https://github.com/beremiz/beremiz", "language": "Python/C", "license": "GPL-2.0", "description": "IEC 61131-3 PLC编程环境"},
+    {"id": "tcunit", "name": "TcUnit", "category": "plc", "url": "https://github.com/tcunit/TcUnit", "language": "C#", "license": "MIT", "description": "TwinCAT 3单元测试框架"},
+    {"id": "tcopen", "name": "TcOpen", "category": "plc", "url": "https://github.com/TcOpenGroup/TcOpen", "language": "C#", "license": "MIT", "description": "TwinCAT3工业自动化框架"},
+    
+    {"id": "open62541", "name": "open62541", "category": "protocols", "url": "https://github.com/open62541/open62541", "language": "C", "license": "MPL-2.0", "description": "OPC UA开源实现"},
+    {"id": "freeopcua", "name": "FreeOpcUa", "category": "protocols", "url": "https://github.com/FreeOpcUa/python-opcua", "language": "Python", "license": "LGPL-3.0", "description": "OPC UA Python库"},
+    {"id": "gopcua", "name": "gopcua", "category": "protocols", "url": "https://github.com/gopcua/opcua", "language": "Go", "license": "MIT", "description": "Go语言OPC UA库"},
+    {"id": "libplctag", "name": "libplctag", "category": "protocols", "url": "https://github.com/libplctag/libplctag", "language": "C", "license": "MPL-2.0", "description": "PLC通信库"},
+    {"id": "iotclient", "name": "IoTClient", "category": "protocols", "url": "https://github.com/zhaopeiym/IoTClient", "language": "C#", "license": "MIT", "description": "工业通信协议客户端"},
+    {"id": "python-snap7", "name": "python-snap7", "category": "protocols", "url": "https://github.com/gijzelaerr/python-snap7", "language": "Python", "license": "MIT", "description": "Siemens S7通信库"},
+    {"id": "pylogix", "name": "pylogix", "category": "protocols", "url": "https://github.com/dmroeder/pylogix", "language": "Python", "license": "MIT", "description": "Allen Bradley PLC通信"},
+    {"id": "pycomm3", "name": "pycomm3", "category": "protocols", "url": "https://github.com/ottowayi/pycomm3", "language": "Python", "license": "MIT", "description": "Ethernet/IP库"},
+    
+    {"id": "thingsboard", "name": "ThingsBoard", "category": "iiot-platforms", "url": "https://github.com/thingsboard/thingsboard", "language": "Java", "license": "Apache-2.0", "description": "物联网设备管理和数据可视化"},
+    {"id": "streampipes", "name": "Apache StreamPipes", "category": "iiot-platforms", "url": "https://github.com/apache/streampipes", "language": "Java", "license": "Apache-2.0", "description": "工业IoT自助式数据分析"},
+    {"id": "sitewhere", "name": "SiteWhere", "category": "iiot-platforms", "url": "https://github.com/sitewhere/sitewhere", "language": "Java", "license": "Apache-2.0", "description": "工业级IoT应用使能平台"},
+    {"id": "jetlinks", "name": "JetLinks", "category": "iiot-platforms", "url": "https://github.com/jetlinks/jetlinks-community", "language": "Java", "license": "Apache-2.0", "description": "全响应式物联网平台"},
+    {"id": "iot-dc3", "name": "iot-dc3", "category": "iiot-platforms", "url": "https://github.com/pnoker/iot-dc3", "language": "Java", "license": "Apache-2.0", "description": "Spring Cloud分布式IoT平台"},
+    {"id": "dgiot", "name": "dgiot", "category": "iiot-platforms", "url": "https://github.com/dgiot/dgiot", "language": "Erlang/TypeScript", "license": "Apache-2.0", "description": "物联网开源平台"},
+    
+    {"id": "shifu", "name": "Shifu", "category": "edge", "url": "https://github.com/Edgenesis/shifu", "language": "Go", "license": "Apache-2.0", "description": "Kubernetes原生IoT网关"},
+    {"id": "neuron", "name": "Neuron", "category": "edge", "url": "https://github.com/emqx/neuron", "language": "C", "license": "Apache-2.0", "description": "工业IoT连接服务器"},
+    {"id": "thingsboard-gateway", "name": "ThingsBoard Gateway", "category": "edge", "url": "https://github.com/thingsboard/thingsboard-gateway", "language": "Python", "license": "Apache-2.0", "description": "协议网关集成"},
+    
+    {"id": "freecad", "name": "FreeCAD", "category": "cad", "url": "https://github.com/FreeCAD/FreeCAD", "language": "C++/Python", "license": "LGPL-2.0", "description": "基于OpenCASCADE的开源参数化3D CAD"},
+    {"id": "openscad", "name": "OpenSCAD", "category": "cad", "url": "https://github.com/openscad/openscad", "language": "C++", "license": "GPL-2.0", "description": "程序员导向的3D建模器"},
+    {"id": "qcad", "name": "QCAD", "category": "cad", "url": "https://github.com/qcad/qcad", "language": "C++/JavaScript", "license": "GPL-3.0", "description": "2D CAD解决方案"},
+    {"id": "librecad", "name": "LibreCAD", "category": "cad", "url": "https://github.com/LibreCAD/LibreCAD", "language": "C++", "license": "GPL-2.0", "description": "2D CAD绘图程序"},
+    {"id": "narocad", "name": "NaroCAD", "category": "cad", "url": "https://github.com/mikowiec/rhioCAD", "language": "C++", "license": "LGPL-2.1", "description": "可扩展的3D参数化建模CAD"},
+    {"id": "visualscriptcad", "name": "VisualScriptCAD", "category": "cad", "url": "https://github.com/kovacsv/visualscriptcad", "language": "TypeScript", "license": "MIT", "description": "基于Web的脚本化CAD"},
+    {"id": "rapcad", "name": "RapCAD", "category": "cad", "url": "https://github.com/GilesBathgate/RapCAD", "language": "C++", "license": "GPL-3.0", "description": "参数化CAD脚本语言"},
+    {"id": "brlcad", "name": "BRL-CAD", "category": "cad", "url": "https://github.com/BRL-CAD/brlcad", "language": "C", "license": "BSD-3-Clause", "description": "健壮的实体几何CAD系统"},
+    {"id": "mccad", "name": "McCAD", "category": "cad", "url": "https://github.com/inr-kit/McCAD-Library", "language": "C++", "license": "LGPL-3.0", "description": "CAD模型转换工具库"},
+    {"id": "jsketcher", "name": "JSketcher", "category": "cad", "url": "https://github.com/xibyte/jsketcher", "language": "JavaScript", "license": "MIT", "description": "Web端参数化CAD"},
+    {"id": "brepcad", "name": "BrepCAD", "category": "cad", "url": "https://github.com/qunat/Pythonocc-CAD", "language": "Python", "license": "MIT", "description": "PythonOCC CAD扩展"},
+    {"id": "macad3d", "name": "Macad3D", "category": "cad", "url": "https://github.com/Macaad3d/Macad3D", "language": "C#", "license": "MIT", "description": ".NET开源3D CAD"},
+    
+    {"id": "openfoam", "name": "OpenFOAM", "category": "cae", "url": "https://github.com/OpenFOAM/OpenFOAM-dev", "language": "C++", "license": "GPL-3.0", "description": "计算流体力学(CFD)软件"},
+    {"id": "fastcae", "name": "FastCAE", "category": "cae", "url": "https://github.com/DISOGitHub/FastCAE", "language": "C++/Qt", "license": "LGPL-3.0", "description": "开源CAE前后处理平台"},
+    
+    {"id": "librepcb", "name": "LibrePCB", "category": "eda", "url": "https://github.com/LibrePCB/LibrePCB", "language": "C++/Qt", "license": "GPL-3.0", "description": "电路板设计工具"},
+    
+    {"id": "opennurbs", "name": "openNURBS", "category": "geometry-kernel", "url": "https://github.com/mcneel/opennurbs", "language": "C++", "license": "MIT", "description": "NURBS曲线曲面库"},
+    {"id": "lnlib", "name": "LNLib", "category": "geometry-kernel", "url": "https://github.com/BIMCoderLiang/LNLib", "language": "C++", "license": "MIT", "description": "轻量级NURBS算法库"},
+    
+    {"id": "openscenegraph", "name": "OpenSceneGraph", "category": "renderer", "url": "https://github.com/openscenegraph/OpenSceneGraph", "language": "C++", "license": "LGPL-2.0", "description": "高性能3D场景图引擎"},
+    {"id": "vtk", "name": "VTK", "category": "renderer", "url": "https://github.com/Kitware/VTK", "language": "C++", "license": "BSD-3-Clause", "description": "可视化工具包"},
+    {"id": "mayo", "name": "Mayo", "category": "renderer", "url": "https://github.com/fougue/mayo", "language": "C++/Qt", "license": "LGPL-3.0", "description": "3D CAD查看器"},
+    
+    {"id": "solvespace", "name": "SolveSpace", "category": "constraint-solver", "url": "https://github.com/solvespace/solvespace", "language": "C++", "license": "GPL-3.0", "description": "参数化3D求解器"},
+    {"id": "planegcs", "name": "PlaneGCS", "category": "constraint-solver", "url": "https://github.com/CadQuery/PlaneGCS", "language": "C++", "license": "LGPL-3.0", "description": "CadQuery几何约束求解"},
+    {"id": "psketcher", "name": "psketcher", "category": "constraint-solver", "url": "https://github.com/peizhan/psketcher", "language": "Python", "license": "MIT", "description": "参数化草图求解器"},
+    {"id": "geosolver", "name": "geosolver", "category": "constraint-solver", "url": "https://github.com/seominjoon/geosolver", "language": "Python", "license": "MIT", "description": "几何约束求解研究库"},
+    {"id": "frontier", "name": "Frontier", "category": "constraint-solver", "url": "https://github.com/Geoplexity/Frontier", "language": "C", "license": "MIT", "description": "几何约束全局求解"},
+    
+    {"id": "saribbon", "name": "SARibbon", "category": "ui-framework", "url": "https://github.com/czyt1988/SARibbon", "language": "C++/Qt", "license": "MIT", "description": "Qt Ribbon界面组件"},
+    {"id": "qtribbon", "name": "QtRibbonGUI", "category": "ui-framework", "url": "https://github.com/liang1057/QtRibbonGUI", "language": "C++/Qt", "license": "MIT", "description": "Qt Office风格Ribbon"},
+    
+    {"id": "libspatialindex", "name": "libspatialindex", "category": "spatial-index", "url": "https://github.com/libspatialindex/libspatialindex", "language": "C++", "license": "MIT", "description": "高性能空间索引库"},
+    
+    {"id": "ifcpp", "name": "IFC++", "category": "data-format", "url": "https://github.com/ifcquery/ifcplusplus", "language": "C++", "license": "LGPL-3.0", "description": "IFC建筑数据格式解析"},
+    
+    {"id": "cgal", "name": "CGAL", "category": "computational-geometry", "url": "https://github.com/CGAL/cgal", "language": "C++", "license": "LGPL-3.0/GPL-3.0", "description": "计算几何算法库"}
+  ]
+}
