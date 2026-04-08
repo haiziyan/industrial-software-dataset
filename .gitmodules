@@ -1,0 +1,12 @@
+[submodule "submodules/automation/plc/openplc"]
+	path = submodules/automation/plc/openplc
+	url = https://github.com/thiagoralves/OpenPLC_v3.git
+[submodule "submodules/automation/protocols/libplctag"]
+	path = submodules/automation/protocols/libplctag
+	url = https://github.com/libplctag/libplctag.git
+[submodule "submodules/automation/protocols/iotclient"]
+	path = submodules/automation/protocols/iotclient
+	url = https://github.com/zhaopeiym/IoTClient.git
+[submodule "submodules/automation/protocols/python-snap7"]
+	path = submodules/automation/protocols/python-snap7
+	url = https://github.com/gijzelaerr/python-snap7.git
