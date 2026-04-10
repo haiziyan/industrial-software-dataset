@@ -44,13 +44,13 @@
 ### 克隆完整仓库（包括所有子模块）
 
 ```bash
-git clone --recursive https://github.com/YOUR_USERNAME/industrial-software-dataset.git
+git clone --recursive https://github.com/haiziyan/industrial-software-dataset.git
 ```
 
 ### 仅克隆主仓库
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/industrial-software-dataset.git
+git clone https://github.com/haiziyan/industrial-software-dataset.git
 cd industrial-software-dataset
 git submodule init
 git submodule update
