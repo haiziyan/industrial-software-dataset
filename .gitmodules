@@ -40,3 +40,48 @@
 [submodule "submodules/design-manufacturing/spatial-index/libspatialindex"]
 	path = submodules/design-manufacturing/spatial-index/libspatialindex
 	url = https://github.com/libspatialindex/libspatialindex.git
+[submodule "submodules/automation/scada/rapid-scada"]
+	path = submodules/automation/scada/rapid-scada
+	url = https://github.com/RapidScada/scada-v6.git
+[submodule "submodules/automation/plc/tcunit"]
+	path = submodules/automation/plc/tcunit
+	url = https://github.com/tcunit/TcUnit.git
+[submodule "submodules/automation/plc/tcopen"]
+	path = submodules/automation/plc/tcopen
+	url = https://github.com/TcOpenGroup/TcOpen.git
+[submodule "submodules/automation/protocols/open62541"]
+	path = submodules/automation/protocols/open62541
+	url = https://github.com/open62541/open62541.git
+[submodule "submodules/automation/protocols/pycomm3"]
+	path = submodules/automation/protocols/pycomm3
+	url = https://github.com/ottowayi/pycomm3.git
+[submodule "submodules/automation/iiot-platforms/sitewhere"]
+	path = submodules/automation/iiot-platforms/sitewhere
+	url = https://github.com/sitewhere/sitewhere.git
+[submodule "submodules/automation/iiot-platforms/jetlinks"]
+	path = submodules/automation/iiot-platforms/jetlinks
+	url = https://github.com/jetlinks/jetlinks-community.git
+[submodule "submodules/automation/iiot-platforms/iot-dc3"]
+	path = submodules/automation/iiot-platforms/iot-dc3
+	url = https://github.com/pnoker/iot-dc3.git
+[submodule "submodules/automation/edge/shifu"]
+	path = submodules/automation/edge/shifu
+	url = https://github.com/Edgenesis/shifu.git
+[submodule "submodules/design-manufacturing/cad/freecad"]
+	path = submodules/design-manufacturing/cad/freecad
+	url = https://github.com/FreeCAD/FreeCAD.git
+[submodule "submodules/design-manufacturing/cad/qcad"]
+	path = submodules/design-manufacturing/cad/qcad
+	url = https://github.com/qcad/qcad.git
+[submodule "submodules/design-manufacturing/cad/brlcad"]
+	path = submodules/design-manufacturing/cad/brlcad
+	url = https://github.com/BRL-CAD/brlcad.git
+[submodule "submodules/design-manufacturing/eda/librepcb"]
+	path = submodules/design-manufacturing/eda/librepcb
+	url = https://github.com/LibrePCB/LibrePCB.git
+[submodule "submodules/design-manufacturing/constraint-solver/geosolver"]
+	path = submodules/design-manufacturing/constraint-solver/geosolver
+	url = https://github.com/seominjoon/geosolver.git
+[submodule "submodules/design-manufacturing/data-format/ifcpp"]
+	path = submodules/design-manufacturing/data-format/ifcpp
+	url = https://github.com/ifcquery/ifcplusplus.git
